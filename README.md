@@ -159,10 +159,10 @@ http://localhost:3000
 
 ## 👨‍💻 Author
 
-Developed by **Your Name**
+Developed by **Sirivalli**
 
 GitHub:  
-https://github.com/YOUR_USERNAME
+https://github.com/Sirivalli-1010
 
 ---
 
