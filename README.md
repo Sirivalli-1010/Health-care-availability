@@ -81,7 +81,7 @@ rural-health/
 ### 1️⃣ Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/rural-health.git
+git clone https://github.com/Sirivalli-1010/rural-health.git
 cd rural-health
 ```
 
